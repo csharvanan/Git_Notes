@@ -7,8 +7,11 @@
 **What is Version Control System?**
 
 A **VCS** is software that tracks and manages changes to source code or documents over time
+
 - It lets multiple developers work on a project at the same time.
+
 - It keeps a history of every modification so you can undo mistakes or return to an older version.
+
 - Popular examples include Git, SVN, and Mercurial
 
 ### **Types of Version Control System** 
@@ -16,12 +19,16 @@ A **VCS** is software that tracks and manages changes to source code or document
 **(i) Local Version Control System** - Maintained in Local Computer
 
 **(ii) Centerlized Version Control System (Subversion)**
+
 - A central server story repository
+
 - Developer pull code form server and make changer then push back to the server
+
 - This **single point of failure** , If server goes down, development stops.
 
 **(iii) Distributed Version Control Systerm (Git)**
 - Every Developer has full copy of the repository including history (In Local Repository)
+
 - **Not possible to single point of failure**
 
 ## Git Configuration (Register on Git with Username with Email)

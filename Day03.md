@@ -69,9 +69,13 @@
 ## Pull Requests (PR)
 
 - **Purpose**:
-- Review code  
-- Discuss changes  
+
+- Review code 
+
+- Discuss changes 
+
 - Approve before merging  
+
 
 ### Example Workflow
 
